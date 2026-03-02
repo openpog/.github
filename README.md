@@ -2,8 +2,6 @@
 
 Open Publication Origin Gateway (OpenPOG) is an open, vendor-neutral, royalty-free initiative for machine-readable publication resolution in an agent-first web.
 
-This repository is the special organization `.github` repository for **OpenPOG**.
-
 ## Mission
 
 OpenPOG defines a minimal interoperable contract that lets clients:
